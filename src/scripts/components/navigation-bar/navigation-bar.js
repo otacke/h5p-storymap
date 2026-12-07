@@ -421,7 +421,10 @@ export default class NavigationBar {
     }
 
     this.progressIndicator.update({
-      now: params.now, min: params.min, max: params.max, text: params.text,
+      now: params.now,
+      min: params.min,
+      max: params.max,
+      text: params.text,
     });
   }
 
