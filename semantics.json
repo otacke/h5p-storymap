@@ -54,7 +54,7 @@
                   "label": "Default"
                 }
               ],
-              "min": "1",
+              "min": 1,
               "field": {
                 "type": "group",
                 "name": "content",
