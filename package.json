@@ -37,7 +37,6 @@
   },
   "dependencies": {
     "dompurify": "^3.5.1",
-    "he": "^2.0.0",
     "leaflet": "^1.9.4",
     "leaflet-minimap": "^3.6.1"
   },
